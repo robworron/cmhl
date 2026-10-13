@@ -15,7 +15,7 @@ const config = {
     "2025-26": "2025",
     "2026-27": "2026",
   },
-  timeOfYear: "offseasonSchedule", // OPTIONS ARE: 'regularSeason', 'finals', 'offseasonChampions', 'offseasonRegister', 'offseasonSchedule'
+  timeOfYear: "regularSeason", // OPTIONS ARE: 'regularSeason', 'finals', 'offseasonChampions', 'offseasonRegister', 'offseasonSchedule'
   finalsHome: "SEA", // USE ABBREVIATION
   finalsAway: "AXE", // USE ABBREVIATION
   champion: "AXE", // USE ABBREVIATION
