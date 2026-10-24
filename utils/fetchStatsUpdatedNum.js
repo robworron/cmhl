@@ -16,6 +16,6 @@ export const fetchStatsUpdatedNum = unstable_cache(
   getStatsUpdatedNum,
   ["statsUpdatedNum"],
   {
-    revalidate: 86400,
+    revalidate: 10800,
   },
 );

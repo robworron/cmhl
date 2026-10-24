@@ -25,7 +25,7 @@ async function getSchedule(season) {
 const fetchCurrentSeasonSchedule = unstable_cache(
   getSchedule,
   ["schedule", "current"],
-  { revalidate: 86400 },
+  { revalidate: 10800 },
 );
 
 const fetchArchivedSeasonSchedule = unstable_cache(

@@ -58,7 +58,7 @@ const fetchCurrentSeasonStats = unstable_cache(
   getStats,
   (season, position) => ["stats", "current", season, position],
   {
-    revalidate: 86400,
+    revalidate: 10800,
   },
 );
 

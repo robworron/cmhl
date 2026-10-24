@@ -28,7 +28,7 @@ async function getGoalieGameData(season) {
 const fetchCurrentSeason = unstable_cache(
   getGoalieGameData,
   ["goalieGameData", "current"],
-  { revalidate: 86400 },
+  { revalidate: 10800 },
 );
 
 const fetchArchivedSeason = unstable_cache(

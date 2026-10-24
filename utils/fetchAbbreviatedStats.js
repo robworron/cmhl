@@ -26,5 +26,5 @@ async function getAbbreviatedStats(season, position) {
 export const fetchAbbreviatedStats = unstable_cache(
   getAbbreviatedStats,
   ["stats", "abbreviated"],
-  { revalidate: 86400 },
+  { revalidate: 10800 },
 );

@@ -24,5 +24,5 @@ async function getGame(season, game) {
 }
 
 export const fetchGame = unstable_cache(getGame, ["game"], {
-  revalidate: 86400,
+  revalidate: 10800,
 });

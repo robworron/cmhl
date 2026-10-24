@@ -22,5 +22,5 @@ async function getAbbreviatedSchedule(season, weekNum) {
 export const fetchAbbreviatedSchedule = unstable_cache(
   getAbbreviatedSchedule,
   ["schedule", "abbreviated"],
-  { revalidate: 86400 },
+  { revalidate: 10800 },
 );

@@ -26,7 +26,7 @@ async function getStandings(season) {
 const fetchCurrentSeason = unstable_cache(
   getStandings,
   ["standings", "current"],
-  { revalidate: 86400 },
+  { revalidate: 10800 },
 );
 
 const fetchArchivedSeason = unstable_cache(

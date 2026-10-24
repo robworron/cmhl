@@ -27,7 +27,7 @@ async function getSkaterGameData(season) {
 const fetchCurrentSeasonSkaterGameData = unstable_cache(
   getSkaterGameData,
   ["skaterGameData", "current"],
-  { revalidate: 86400 },
+  { revalidate: 10800 },
 );
 
 const fetchArchivedSeasonSkaterGameData = unstable_cache(

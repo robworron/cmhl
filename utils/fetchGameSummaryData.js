@@ -27,7 +27,7 @@ const fetchCurrentSeasonGameSummaryData = unstable_cache(
   getGameSummaryData,
   ["gameSummaryData", "currentSeason"],
   {
-    revalidate: 86400,
+    revalidate: 10800,
   },
 );
 

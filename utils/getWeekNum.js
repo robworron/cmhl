@@ -9,10 +9,6 @@ async function getWeekNum() {
   return data[0][0];
 }
 
-/**
 export const fetchWeekNum = unstable_cache(getWeekNum, ["week-num"], {
-  revalidate: 3600,
+  revalidate: 10800,
 });
- */
-
-export const fetchWeekNum = getWeekNum;
