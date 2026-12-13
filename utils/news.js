@@ -1,6 +1,17 @@
 // NEWEST ITEM ON TOP
 export const NEWS = [
   {
+    id: 20261212,
+    title: "Holiday Break Approaches",
+    subtitle:
+      "CMHL's most competitive season to date reaches midpoint as 2026 nears its conclusion",
+    date: "December 12, 2026",
+    primaryImage: "/news-images/20261212.webp",
+    images: ["newsfeed/2026-holiday.webp"],
+    imageSize: "Large",
+    textBody: `The end of the year is nearing, and with it the annual two week recess. Players and coaches are reminded that the final games of the 2026 year will be played next Friday, December 18th as the calendar flips and the season reaches its midpoint. The break offers teams an opportunity to rest and regroup in what is sure to be an exciting second half of the season.\n\nThis season's front half has proved that this year's title is as wide open as it's ever been. Coming into the final week of the 2026 slate, the Seamen (8-2) land atop the table. They will take their five game winning streak into a 9:15pm showdown against a suddenly hot Rockies squad (4-5-1) who have earned points in four straight. Narrowly behind the Seamen lie both the Jagrbombs (7-3) and the Gulls (6-2-2). The Jagrbombs, winners of five of their last six, will square off against back-to-back defending champion Axemen (5-5) at 9:30pm, while the Gulls conclude the year with an 8:15pm matchup against the Pistols (2-8). Closing out 2026 at 10:30pm are Toonie Tuesday (3-5-2) and the Icemen (2-7-1) as both teams look to get off the schneid and enter 2027 on a positive note.\n\nAs of Week 9, the Gulls' Jaret Chipman leads the scoring race with 23 points, with 2025-26 scoring champion Matthew Maidens of the Seamen right behind him at 22 points. Maidens' 13 goals edge out Chipman's 12 for the goal-scoring lead, however, with Riley Benevento of the Gulls right there as well with 11. For goalies, a three-way tie atop the wins table has emerged between Reid Morgan (Seamen), Michael Louras (Jagrbombs), and Kyle Underhill (Gulls) as each has five. Cassidy Traver of the Axemen is just behind with four.\n\nA reminder that after next week, play resumes in 2027 on January 8 for a week before the CMHL crosses borders with its debut games in the USA at Riverworks in Buffalo, NY, on Sunday, January 17. We wish everyone a happy holiday season, and best of luck through the rest of the season.`,
+  },
+  {
     id: 20260901,
     title: "2026-27 CMHL Schedule Released",
     subtitle: "CMHL returns with puck drop at the Gale on October 9th",
